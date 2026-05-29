@@ -1,0 +1,7 @@
+{
+    "private": true,
+    "scripts": {
+        "start": "node main.js",
+        "generate": "node generateKeyPair.js"
+    }
+}
