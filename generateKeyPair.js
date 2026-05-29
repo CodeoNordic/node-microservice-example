@@ -15,5 +15,5 @@ const keyPair = crypto.generateKeyPairSync('rsa', {
     }
 });
 
-fs.writeFileSync("public_key", keyPair.publicKey);
-fs.writeFileSync("private_key", keyPair.privateKey);
+fs.writeFileSync("public_key.pub", keyPair.publicKey);
+fs.writeFileSync("private_key.pem", keyPair.privateKey);
